@@ -6,4 +6,5 @@ Health Insurance Subrogation Training (5 days), built on the same engine as the 
 - **Course content:** `js/cs-course.js` (days, objectives, topics, modules).
 - **Handouts:** `handouts/<deck>.pdf`, the full original deck.
 - **Hosting:** Cloudflare Worker `healthsubrotraining` (Workers Builds deploys every push to `main`). Storage is the shared `LSH_KV` namespace under the `hs:` prefix. Secrets on the Worker: `MASTER_ADMIN_PASSWORD`, `PORTAL_SSO_SECRET` (the same value the Training Portal signs its tickets with).
-- **Checks:** `.github/workflows` runs the site check, the SSO rules, a Worker dry-run build and the browser smoke, fit and contrast tests.
+- **Scorecard:** the standard LSH Scorecard, `js/lsh-scorecard.js` (the same file in every linear LSH course: change it in one, copy it to all), set up for this course in `js/cs-scorecard-setup.js` from the grading in `js/cs-scorecard.js`. Every approved trainee shows on 🏅 Scorecards by themselves, in their batch, read again once a minute while the page is open.
+- **Checks:** `.github/workflows` runs the site check, the SSO rules, a Worker dry-run build and the browser smoke, fit and contrast tests, and the Scorecard's new-trainee check (`.github/scripts/scorecard-new-trainees.cjs`).
