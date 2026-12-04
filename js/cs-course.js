@@ -68,11 +68,6 @@ window.LN_COURSE = {
         { id: "d1-deck", kind: "slides", deck: "hs-day1", title: "Health Insurance Subrogation Training \u00b7 Day 1", slides: 47 },
         { id: "d1-sim", kind: "practice", sim: "hs1-sim", title: "Practical Simulation", label: "Simulation", note: "Work today's lesson on a case, step by step, scored out of 100." },
         { id: "d1-check", kind: "practice", sim: "hs1-check", title: "Knowledge Check", label: "Knowledge Check", note: "Questions on today's lesson, scored out of 100, with feedback on every answer." },
-        { id: "d1-handouts", kind: "files", title: "Handouts", label: "Handouts",
-          note: "The full deck, to keep and read after the session.",
-          items: [
-            { title: "Health Insurance Subrogation Training \u00b7 Day 1", link: "/handouts/hs-day1.pdf" }
-          ] }
       ]
     },
     {
@@ -99,11 +94,6 @@ window.LN_COURSE = {
         { id: "d2-deck", kind: "slides", deck: "hs-day2", title: "Health Insurance Subrogation Training \u00b7 Day 2", slides: 53 },
         { id: "d2-sim", kind: "practice", sim: "hs2-sim", title: "Practical Simulation", label: "Simulation", note: "Work today's lesson on a case, step by step, scored out of 100." },
         { id: "d2-check", kind: "practice", sim: "hs2-check", title: "Knowledge Check", label: "Knowledge Check", note: "Questions on today's lesson, scored out of 100, with feedback on every answer." },
-        { id: "d2-handouts", kind: "files", title: "Handouts", label: "Handouts",
-          note: "The full deck, to keep and read after the session.",
-          items: [
-            { title: "Health Insurance Subrogation Training \u00b7 Day 2", link: "/handouts/hs-day2.pdf" }
-          ] }
       ]
     },
     {
@@ -155,12 +145,6 @@ window.LN_COURSE = {
           note: "Work Global Health Blue-Shield's Notice of Lien to the final payoff, put the HI Subro workflow in order, then sort six plans' documents by the rules that govern them." },
         { id: "d3-sim", kind: "practice", sim: "hs3-sim", title: "Practical Simulation", label: "Simulation", note: "Work today's lesson on a case, step by step, scored out of 100." },
         { id: "d3-check", kind: "practice", sim: "hs3-check", title: "Knowledge Check", label: "Knowledge Check", note: "Questions on today's lesson, scored out of 100, with feedback on every answer." },
-        { id: "d3-handouts", kind: "files", title: "Handouts", label: "Handouts",
-          note: "The full deck, to keep and read after the session.",
-          items: [
-            { title: "Health Insurance Subrogation Training \u00b7 Day 3", link: "/handouts/hs-day3.pdf" },
-            { title: "Sample: Notice of Statutory Subrogation Lien", link: "/decks/docs/notice-of-statutory-subrogation-lien.pdf" }
-          ] }
       ]
     },
     {
@@ -188,11 +172,6 @@ window.LN_COURSE = {
         { id: "d4-deck", kind: "slides", deck: "hs-day4", title: "Health Insurance Subrogation Training \u00b7 Day 4", slides: 59 },
         { id: "d4-sim", kind: "practice", sim: "hs4-sim", title: "Practical Simulation", label: "Simulation", note: "Work today's lesson on a case, step by step, scored out of 100." },
         { id: "d4-check", kind: "practice", sim: "hs4-check", title: "Knowledge Check", label: "Knowledge Check", note: "Questions on today's lesson, scored out of 100, with feedback on every answer." },
-        { id: "d4-handouts", kind: "files", title: "Handouts", label: "Handouts",
-          note: "The full deck, to keep and read after the session.",
-          items: [
-            { title: "Health Insurance Subrogation Training \u00b7 Day 4", link: "/handouts/hs-day4.pdf" }
-          ] }
       ]
     },
     {
@@ -236,11 +215,6 @@ window.LN_COURSE = {
           link: "https://drive.google.com/file/d/1sUjQCpEqkrvf802Ck23aajx4Z2ox8zgE/view" },
         { id: "d5-sim", kind: "practice", sim: "hs5-sim", title: "Practical Simulation", label: "Simulation", note: "Work today's lesson on a case, step by step, scored out of 100." },
         { id: "d5-check", kind: "practice", sim: "hs5-check", title: "Knowledge Check", label: "Knowledge Check", note: "Questions on today's lesson, scored out of 100, with feedback on every answer." },
-        { id: "d5-handouts", kind: "files", title: "Handouts", label: "Handouts",
-          note: "The full deck, to keep and read after the session.",
-          items: [
-            { title: "Health Insurance Subrogation Training \u00b7 Day 5", link: "/handouts/hs-day5.pdf" }
-          ] }
       ]
     }
   ]
