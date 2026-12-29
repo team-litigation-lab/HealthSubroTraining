@@ -125,6 +125,7 @@ const ticket = (t, secret = SECRET) => { const p = b64u(JSON.stringify(t)); retu
       r = await call(base, '/api/storage/set', { key: recKey, value: JSON.stringify(Object.assign({}, cur, { [flag]: true })) }, aTok); assert.equal(r.status, 200);
       r = await get(live); assert.equal(r.status, 401, `a ${flag} trainee's session ends`); assert.equal(r.j.code, 'access-removed');
       r = await call(base, '/api/storage/set', { key: 'progress:' + id, value: '{}' }, live); assert.equal(r.status, 401, `a ${flag} trainee cannot save`);
+      { const h = await worker.fetch(new Request('https://x/handouts/a.pdf', { headers: { Authorization: 'Bearer ' + live } }), Object.assign({ ASSETS }, base)); assert.equal(h.status, 403, `a ${flag} trainee gets no handout`); }
       r = await call(base, '/api/auth/refresh', {}, live); assert.equal(r.status, 401, `a ${flag} trainee's session cannot be renewed`);
       r = await call(base, '/api/checkin', {}, live); assert.equal(r.status, 401);
       r = await call(base, '/api/auth/portal', { ticket: ticket({ first: 'Jane', last: 'Doe', b: 'B100926', exp: exp() }) });

@@ -335,7 +335,7 @@ export default {
       /* ---------- 📄 the handout PDFs (the full decks): for a signed-in session only ----------
          wrangler.json's run_worker_first sends /handouts/* here before the static files are looked at. The page asks for a
          handout with its session token (js/ln-viewer.js) and shows it from a blob: URL with the PDF toolbar hidden. A request
-         with no valid token (a copied link, a stranger, a search engine) gets 401; a staff member whose access the Portal closed gets 403.
+         with no valid token (a copied link, a stranger, a search engine) gets 401; anyone whose access was closed or removed gets 403.
          Open mode (no admin password set yet) serves it as before. */
       if (path.startsWith("/handouts/")) {
         const no = (status, msg) => new Response(msg, { status, headers: { "Content-Type": "text/plain; charset=utf-8", "Cache-Control": "no-store" } });
@@ -343,6 +343,7 @@ export default {
           const who = await readToken(env, request);
           if (!who) return no(401, "Sign-in required");
           if (who.role === "t" && await staffBlocked(env, who.id)) return no(403, STAFF_CLOSED.error);
+          if (who.role === "t" && await traineeRemoved(env, who.id)) return no(403, REMOVED_MSG);
         }
         const res = await env.ASSETS.fetch(request);
         const h = new Headers(res.headers);
