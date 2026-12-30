@@ -205,6 +205,13 @@ window.LN_COURSE = {
               ["ERISA self-funded plan", "Federal law and the plan's own terms: the Made Whole and Common Fund doctrines may not apply"],
               ["Medicare, Medicaid, VA & TRICARE", "Each program's own recovery rules and process"]
             ], p: "Check the plan type before you ask for a reduction: it decides which rules you can lean on." },
+            { h: "Common fund reduction: a worked example", rows: [
+              ["The idea", "The client's attorney fee and case costs produced the recovery. Where the common fund doctrine applies, the plan bears its share of them, so its lien goes down by the same percentage"],
+              ["When to use it", "Only after the plan documents are in and the attorney confirms that the governing law and the plan's terms allow it"],
+              ["Step 1: the share", "(Attorney fee + case costs) ÷ settlement. Example: ($10,000.00 + $2,000.00) ÷ $40,000.00 = 30%"],
+              ["Step 2: the request", "Lien × (1 − share). Example: $6,000.00 × (1 − 0.30) = $4,200.00"],
+              ["Step 3: put it in writing", "\"We request that the lien be reduced to $4,200.00 under the common fund doctrine, reflecting the plan's 30% share of the fees and costs.\""]
+            ], p: "You work this out with different figures in today's Practical Simulation." },
             { h: "Audit the lien before it's paid", rows: [
               ["Itemization", "Match every charge on the plan's itemization to the bills and the accident's dates of service"],
               ["Unrelated charges", "Ask for any charge unrelated to the accident to be removed"],
